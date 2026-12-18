@@ -1,6 +1,7 @@
 {
   "itemGroup.arcana": "Arcana",
   "item.arcana.arcane_shard": "Fragmento arcano",
+  "entity.arcana.drowned_astronomer": "Astrónomo ahogado",
   "item.arcana.arcane_staff": "Bastón arcano",
   "spell.arcana.arcane_bolt": "Rayo arcano",
   "spell.arcana.blink": "Parpadeo",

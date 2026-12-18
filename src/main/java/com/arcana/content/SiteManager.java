@@ -16,9 +16,9 @@ import java.util.Map;
 
 /** Carga y valida los JSON de estructuras al (re)cargar datapacks. Un JSON roto no tumba al resto. */
 public class SiteManager extends SimpleJsonResourceReloadListener {
-    public static final SiteManager INSTANCE = new SiteManager();
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final Gson GSON = new GsonBuilder().create();
+    public static final SiteManager INSTANCE = new SiteManager(); // debe ir después de GSON
     private volatile Map<ResourceLocation, SiteDefinition> sites = Collections.emptyMap();
 
     private SiteManager() { super(GSON, "arcana/sites"); }

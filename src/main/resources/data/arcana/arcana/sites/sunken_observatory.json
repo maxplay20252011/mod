@@ -1,6 +1,6 @@
 {
   "theme": "Observatorio hundido de los astrónomos ahogados",
-  "biome_tag": "minecraft:is_ocean",
+  "biome_tag": "minecraft:is_deep_ocean",
   "tier": 2,
   "bosses": [ { "entity": "arcana:drowned_astronomer", "count": 1 } ],
   "guards": [

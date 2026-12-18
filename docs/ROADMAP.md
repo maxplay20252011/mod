@@ -22,3 +22,16 @@ mecánicas reutilizables. Cada estructura = un JSON + una loot table + (opcional
 - **Colocación manual en creativo** (para más adelante): comando `/arcana place <site>` y un ítem "Colocador de
   estructuras" solo creativo. Ambos leen `SiteManager`, así cada estructura nueva queda disponible sin código extra.
   Decidir cómo se maneja el terreno irregular o chunks sin cargar (colocar entera vs. rechazar con aviso).
+
+## Requisito de calidad (todas las estructuras): interiores muy bien decorados
+Una estructura no se da por terminada si el interior es una caja vacía con un cofre. Checklist mínimo por estructura:
+- Iluminación coherente con el tema (nada de salas a oscuras salvo que sea intencional).
+- Al menos 3 zonas distinguibles (entrada, sala principal/jefe, estancia secundaria o tesoro).
+- Mobiliario y atrezzo temáticos (estanterías, mesas de trabajo, flora/coral, cadenas, vidrieras...), suelo con diseño.
+- Varios contenedores con loot temático; el loot del jefe aparte.
+- Variación determinista por posición (hash) para que no se vea repetido.
+Referencia: `SunkenObservatory` (biblioteca, telescopio, linternas con cadenas, taracea de suelo, vidrieras).
+
+## Estado
+- Fase 0 ✅, Fase 1 (magia) ✅, Fase 2 (estructura piloto) ✅ verificada en servidor dedicado
+  (generación natural en océano profundo, jefe + guardias, loot).
