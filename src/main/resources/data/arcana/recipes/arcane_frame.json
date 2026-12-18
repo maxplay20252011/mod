@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:prismarine_bricks" }, { "item": "minecraft:prismarine_bricks" },
+    { "item": "minecraft:prismarine_bricks" }, { "item": "minecraft:prismarine_bricks" },
+    { "item": "arcana:arcane_shard" }
+  ],
+  "result": { "item": "arcana:arcane_frame", "count": 4 }
+}

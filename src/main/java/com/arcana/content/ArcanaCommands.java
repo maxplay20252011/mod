@@ -33,7 +33,14 @@ public final class ArcanaCommands {
                                 .suggests((c, b) -> SharedSuggestionProvider.suggestResource(SiteManager.INSTANCE.all().keySet(), b))
                                 .executes(c -> place(c, null))
                                 .then(Commands.argument("pos", BlockPosArgument.blockPos())
-                                        .executes(c -> place(c, BlockPosArgument.getBlockPos(c, "pos")))))));
+                                        .executes(c -> place(c, BlockPosArgument.getBlockPos(c, "pos"))))))
+                .then(Commands.literal("portal")
+                        .then(Commands.argument("pos", BlockPosArgument.blockPos()).executes(c -> {
+                            BlockPos p = BlockPosArgument.getBlockPos(c, "pos");
+                            com.arcana.portal.ArcanePortals.build(c.getSource().getLevel(), p);
+                            c.getSource().sendSuccess(() -> Component.translatable("message.arcana.portal_built", p.getX(), p.getY(), p.getZ()), true);
+                            return 1;
+                        }))));
     }
 
     private static int place(CommandContext<CommandSourceStack> c, BlockPos explicit) {

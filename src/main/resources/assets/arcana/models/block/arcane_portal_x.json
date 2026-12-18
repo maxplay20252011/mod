@@ -1,0 +1,6 @@
+{
+  "render_type": "minecraft:translucent",
+  "textures": { "p": "minecraft:block/purple_stained_glass", "particle": "minecraft:block/purple_stained_glass" },
+  "elements": [ { "from": [0, 0, 6], "to": [16, 16, 10], "faces": {
+    "north": { "texture": "#p" }, "south": { "texture": "#p" } } } ]
+}

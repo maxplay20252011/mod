@@ -34,6 +34,7 @@ public final class ArcanaRegistries {
         TABS.register(bus);
         com.arcana.magic.ArcanaSpells.register(bus);
         com.arcana.entity.ArcanaEntities.register(bus);
+        com.arcana.portal.ArcanaBlocks.register(bus);
         com.arcana.worldgen.SunkenObservatory.Registry.register(bus);
     }
 }

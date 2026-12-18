@@ -38,3 +38,9 @@ Referencia: `SunkenObservatory` (biblioteca, telescopio, linternas con cadenas, 
 - Colocación manual ✅: `/arcana place <site> [x y z]` y el ítem "Colocador de estructuras" (agachado = cambiar,
   clic derecho = colocar encima del bloque; solo creativo). **Contrato para cada estructura nueva:** si
   `ManualPlacement.active()`, anclarse en `ManualPlacement.origin()` y saltarse comprobaciones de bioma/profundidad.
+- Fase 3 ✅ (piloto): dimensión `arcana:umbral_realm` (noche eterna, bioma `umbral_plains`) + portal arcano.
+  Marco = bloques `arcane_frame` (4 prismarina + 1 fragmento, receta shapeless), rectángulo interior 2..21 x 3..21,
+  se enciende con clic derecho con un fragmento arcano. Viaje 1:1 en X/Z; busca portal existente en ±8 (toda la
+  columna) y si no, construye plataforma + portal. `/arcana portal <x y z>` construye uno de llegada.
+  Pendiente: generación propia del terreno (noise_settings/bloques temáticos), estructuras de la dimensión,
+  clima/partículas del portal, cooldown de supervivencia, las otras 4 dimensiones.

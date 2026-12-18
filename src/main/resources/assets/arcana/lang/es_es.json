@@ -15,5 +15,8 @@
   "message.arcana.placed": "Colocada %s en %s, %s, %s",
   "message.arcana.placed_short": "Colocada: %s",
   "message.arcana.site_selected": "Estructura: %s",
-  "message.arcana.creative_only": "Solo en modo creativo"
+  "message.arcana.creative_only": "Solo en modo creativo",
+  "block.arcana.arcane_frame": "Marco arcano",
+  "block.arcana.arcane_portal": "Portal arcano",
+  "message.arcana.portal_built": "Portal construido en %s, %s, %s"
 }
