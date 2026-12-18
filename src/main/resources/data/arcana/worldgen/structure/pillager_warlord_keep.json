@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:pillager_warlord_keep",
+  "biomes": "#minecraft:has_structure/pillager_outpost",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

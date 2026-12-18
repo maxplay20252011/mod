@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:blackwood_manor",
+  "biomes": "#minecraft:has_structure/woodland_mansion",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

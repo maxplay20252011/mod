@@ -62,3 +62,9 @@ Referencia: `SunkenObservatory` (biblioteca, telescopio, linternas con cadenas, 
   Verificado con `locate`: las vanilla ya no aparecen, las aldeas siguen. Efectos colaterales a tener en cuenta: se pierden
   las trampas/loot vanilla de templos y los spawns de brujas ligados a la choza del pantano (granjas de brujas).
   Pendiente de decidir: pillager outpost, woodland mansion, monumento oceánico, ruinas/naufragios, ruined portals, aldeas.
+- **Rehacer vanilla (lote 2) ✅**: anulados `pillager_outposts` y `woodland_mansions`; los sustituyen `pillager_warlord_keep`
+  (patio amurallado, jefe pillager con invocación de vindicadores/ravager) y `blackwood_manor` (sala grande, jefe vindicator;
+  el tótem de la inmortalidad sigue obtenible en su loot). Verificado: `locate` vanilla ausente, nuestras a 0,8 y 4,8 km;
+  colocación manual con jefe. **Limitación honesta:** la mansión es una sala única grande, mucho menos compleja que la
+  vanilla (decenas de habitaciones) — necesita un arquetipo "mansion" multi-sala para estar a la altura. Pendiente: monumento
+  oceánico, ruinas submarinas y naufragios (el motor aún exige estar sobre el nivel del mar), ruined portals, aldeas, mineshafts.

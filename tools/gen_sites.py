@@ -280,6 +280,60 @@ SITES["dwarven_deep_halls"] = dict(
     boss_loot=[("arcana:arcane_shard", 20, 8, 12), ("minecraft:diamond", 14, 3, 6), ("minecraft:gold_block", 10, 2, 5),
                ("minecraft:netherite_scrap", 8, 1, 3), ("minecraft:enchanted_golden_apple", 1, 1, 1), ("minecraft:totem_of_undying", 2, 1, 1)])
 
+
+SITES["pillager_warlord_keep"] = dict(
+    theme="Fortín del Señor de la Guerra", biome="#minecraft:has_structure/pillager_outpost", step="surface_structures", spacing=(24, 8), tier=3,
+    placement_extra={"exclusion_zone": {"chunk_count": 10, "other_set": "minecraft:villages"}},
+    build=dict(archetype="courtyard", radius=13, ruin=0.1, chests=5, density=65,
+        palette={"wall": M("cobblestone"), "wall_alt": M("dark_oak_planks"), "wall_crack": M("mossy_cobblestone"),
+                 "floor": M("cobblestone"), "floor_alt": M("dark_oak_planks"), "pillar": M("dark_oak_log"),
+                 "roof": M("dark_oak_planks"), "trim": M("stripped_dark_oak_log"), "light": M("shroomlight"),
+                 "window": M("glass"), "foundation": M("cobblestone"), "carpet": M("red_carpet")},
+        decor=dict(
+            floor=[D("white_banner", 1), D("barrel", 2), D("hay_block", 1), D("cobweb", 1), D("candle", 1)],
+            edge=[D("barrel", 3), D("crafting_table", 1), D("fletching_table", 2), D("dark_oak_fence", 2), D("hay_block", 2), D("white_banner", 1)],
+            ceiling=[D("lantern", 3, hanging=True), D("chain", 1)],
+            yard=[D("hay_block", 2), D("barrel", 2), D("campfire", 1), D("dark_oak_fence", 3), D("white_banner", 1), D("cobweb", 1), D("lantern", 1)],
+            centerpiece=[M("dark_oak_log"), M("dark_oak_fence"), M("white_banner")],
+            dais=[M("dark_oak_planks"), M("red_wool"), M("lantern")])),
+    bosses=[dict(entity="minecraft:pillager", boss=dict(name="Señor de la Guerra Saqueador", health=260, damage=12, armor=10, color="red", xp=220,
+        equipment={"mainhand": M("crossbow"), "head": M("iron_helmet"), "chest": M("iron_chestplate")},
+        abilities=[dict(type="summon", entity="minecraft:vindicator", count=3, threshold=0.66),
+                   dict(type="summon", entity="minecraft:ravager", count=1, threshold=0.33),
+                   dict(type="slam", interval=140, radius=6, amount=8),
+                   dict(type="pull", interval=220, radius=14)]))],
+    guards=[("minecraft:pillager", 5, 8), ("minecraft:vindicator", 2, 3)],
+    loot=[SHARD, ("minecraft:crossbow", 5, 1, 1), ("minecraft:arrow", 15, 8, 24), ("minecraft:emerald", 12, 2, 6), ("minecraft:iron_ingot", 12, 2, 6),
+          ("minecraft:diamond", 3, 1, 2), ("minecraft:white_banner", 4, 1, 1), ("minecraft:enchanted_book", 3, 1, 1), ("minecraft:golden_apple", 2, 1, 1)],
+    boss_loot=[("arcana:arcane_shard", 20, 6, 10), ("minecraft:emerald", 14, 6, 12), ("minecraft:diamond", 8, 2, 4),
+               ("minecraft:crossbow", 4, 1, 1), ("minecraft:enchanted_golden_apple", 1, 1, 1), ("minecraft:totem_of_undying", 2, 1, 1)])
+
+SITES["blackwood_manor"] = dict(
+    theme="Mansión del Bosque Negro", biome="#minecraft:has_structure/woodland_mansion", step="surface_structures", spacing=(56, 16), tier=5,
+    placement_extra={"spread_type": "triangular"},
+    build=dict(archetype="hall", half_x=12, half_z=16, chests=6, density=70,
+        palette={"wall": M("cobblestone"), "wall_alt": M("dark_oak_planks"), "wall_crack": M("mossy_cobblestone"),
+                 "floor": M("dark_oak_planks"), "floor_alt": M("spruce_planks"), "pillar": M("dark_oak_log"),
+                 "roof": M("dark_oak_planks"), "trim": M("stripped_dark_oak_log"), "light": M("shroomlight"),
+                 "window": M("glass"), "foundation": M("cobblestone"), "carpet": M("red_carpet")},
+        decor=dict(
+            floor=[D("flower_pot", 2), D("candle", 2), D("cobweb", 2), D("skeleton_skull", 1), D("red_carpet", 2)],
+            edge=[D("bookshelf", 4), D("chiseled_bookshelf", 2), D("barrel", 2), D("lectern", 1), D("cartography_table", 1), D("loom", 1), D("dark_oak_fence", 1)],
+            ceiling=[D("lantern", 3, hanging=True), D("soul_lantern", 1, hanging=True), D("cobweb", 3)],
+            dais=[M("red_terracotta"), M("red_terracotta"), M("lantern")])),
+    bosses=[dict(entity="minecraft:vindicator", boss=dict(name="Barón del Bosque Negro", health=320, damage=15, armor=12, color="red", xp=320,
+        equipment={"mainhand": M("iron_axe"), "head": M("iron_helmet"), "chest": M("diamond_chestplate")},
+        abilities=[dict(type="summon", entity="minecraft:evoker", count=2, threshold=0.66),
+                   dict(type="summon", entity="minecraft:vex", count=4, threshold=0.33),
+                   dict(type="slam", interval=120, radius=7, amount=9),
+                   dict(type="pull", interval=240, radius=14)]))],
+    guards=[("minecraft:vindicator", 4, 6), ("minecraft:evoker", 2, 3)],
+    loot=[SHARD, ("minecraft:emerald", 12, 3, 8), ("minecraft:diamond", 5, 1, 3), ("minecraft:iron_ingot", 12, 3, 8), ("minecraft:gold_ingot", 8, 2, 6),
+          ("minecraft:book", 8, 1, 4), ("minecraft:enchanted_book", 4, 1, 1), ("minecraft:name_tag", 3, 1, 1), ("minecraft:golden_apple", 3, 1, 1),
+          ("minecraft:totem_of_undying", 2, 1, 1)],
+    boss_loot=[("arcana:arcane_shard", 20, 8, 12), ("minecraft:totem_of_undying", 10, 1, 2), ("minecraft:diamond", 12, 3, 6),
+               ("minecraft:emerald_block", 4, 1, 2), ("minecraft:netherite_scrap", 4, 1, 2), ("minecraft:enchanted_golden_apple", 1, 1, 1)])
+
 def build_json(s):
     b = s["build"]
     return {k: v for k, v in b.items()}
@@ -302,7 +356,7 @@ for sid, s in SITES.items():
                                           "terrain_adaptation": "none", "spawn_overrides": {}})
     sp, sep = s["spacing"]
     w(f"worldgen/structure_set/{sid}.json", {"structures": [{"structure": f"arcana:{sid}", "weight": 1}],
-        "placement": {"type": "minecraft:random_spread", "spacing": sp, "separation": sep, "salt": 1000003 + 7919 * (list(SITES).index(sid) + 1)}})
+        "placement": {"type": "minecraft:random_spread", "spacing": sp, "separation": sep, "salt": 1000003 + 7919 * (list(SITES).index(sid) + 1), **s.get("placement_extra", {})}})
     w(f"loot_tables/sites/{sid}.json", loot_table("minecraft:chest", s["loot"], rolls=(4, 7)))
     w(f"loot_tables/bosses/{sid}.json", loot_table("minecraft:entity", s["boss_loot"], rolls=(3, 5)))
 
@@ -316,8 +370,15 @@ VANILLA_REPLACED = {  # structure_set vanilla -> (spacing, separation, salt) ori
     "igloos":          (32, 8, 14357618),  # -> frost_queen_citadel
     "jungle_temples":  (32, 8, 14357619),  # -> jungle_serpent_sanctum
     "swamp_huts":      (32, 8, 14357620),  # -> swamp_witch_hollow
+    "pillager_outposts": (32, 8, 165745296),  # -> pillager_warlord_keep
+    "woodland_mansions": (80, 20, 10387319),  # -> blackwood_manor
+}
+VANILLA_EXTRA = {  # campos extra de la colocación original, se conservan en el set vacío
+    "pillager_outposts": {"exclusion_zone": {"chunk_count": 10, "other_set": "minecraft:villages"}, "frequency": 0.2,
+                          "frequency_reduction_method": "legacy_type_1"},
+    "woodland_mansions": {"spread_type": "triangular"},
 }
 for name, (sp, sep, salt) in VANILLA_REPLACED.items():
     w(f"../minecraft/worldgen/structure_set/{name}.json", {"structures": [],
-        "placement": {"type": "minecraft:random_spread", "spacing": sp, "separation": sep, "salt": salt}})
+        "placement": {"type": "minecraft:random_spread", "spacing": sp, "separation": sep, "salt": salt, **VANILLA_EXTRA.get(name, {})}})
 print(f"{len(VANILLA_REPLACED)} structure_sets vanilla anulados")

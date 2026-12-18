@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "arcana:blackwood_manor",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 56,
+    "separation": 16,
+    "salt": 1095031,
+    "spread_type": "triangular"
+  }
+}

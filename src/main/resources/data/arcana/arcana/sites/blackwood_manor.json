@@ -1,0 +1,163 @@
+{
+  "theme": "Mansión del Bosque Negro",
+  "biome_tag": "minecraft:has_structure/woodland_mansion",
+  "tier": 5,
+  "bosses": [
+    {
+      "entity": "minecraft:vindicator",
+      "count": 1,
+      "boss": {
+        "name": "Barón del Bosque Negro",
+        "health": 320,
+        "damage": 15,
+        "armor": 12,
+        "color": "red",
+        "xp": 320,
+        "equipment": {
+          "mainhand": "minecraft:iron_axe",
+          "head": "minecraft:iron_helmet",
+          "chest": "minecraft:diamond_chestplate"
+        },
+        "abilities": [
+          {
+            "type": "summon",
+            "entity": "minecraft:evoker",
+            "count": 2,
+            "threshold": 0.66
+          },
+          {
+            "type": "summon",
+            "entity": "minecraft:vex",
+            "count": 4,
+            "threshold": 0.33
+          },
+          {
+            "type": "slam",
+            "interval": 120,
+            "radius": 7,
+            "amount": 9
+          },
+          {
+            "type": "pull",
+            "interval": 240,
+            "radius": 14
+          }
+        ],
+        "loot_table": "arcana:bosses/blackwood_manor"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:vindicator",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "entity": "minecraft:evoker",
+      "min": 2,
+      "max": 3
+    }
+  ],
+  "loot_table": "arcana:sites/blackwood_manor",
+  "build": {
+    "archetype": "hall",
+    "half_x": 12,
+    "half_z": 16,
+    "chests": 6,
+    "density": 70,
+    "palette": {
+      "wall": "minecraft:cobblestone",
+      "wall_alt": "minecraft:dark_oak_planks",
+      "wall_crack": "minecraft:mossy_cobblestone",
+      "floor": "minecraft:dark_oak_planks",
+      "floor_alt": "minecraft:spruce_planks",
+      "pillar": "minecraft:dark_oak_log",
+      "roof": "minecraft:dark_oak_planks",
+      "trim": "minecraft:stripped_dark_oak_log",
+      "light": "minecraft:shroomlight",
+      "window": "minecraft:glass",
+      "foundation": "minecraft:cobblestone",
+      "carpet": "minecraft:red_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:flower_pot",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:candle",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:skeleton_skull",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:red_carpet",
+          "weight": 2
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:bookshelf",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:chiseled_bookshelf",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:lectern",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:cartography_table",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:loom",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:dark_oak_fence",
+          "weight": 1
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:lantern",
+          "weight": 3,
+          "props": {
+            "hanging": "true"
+          }
+        },
+        {
+          "block": "minecraft:soul_lantern",
+          "weight": 1,
+          "props": {
+            "hanging": "true"
+          }
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 3
+        }
+      ],
+      "dais": [
+        "minecraft:red_terracotta",
+        "minecraft:red_terracotta",
+        "minecraft:lantern"
+      ]
+    }
+  }
+}

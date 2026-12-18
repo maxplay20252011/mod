@@ -1,0 +1,187 @@
+{
+  "theme": "Fortín del Señor de la Guerra",
+  "biome_tag": "minecraft:has_structure/pillager_outpost",
+  "tier": 3,
+  "bosses": [
+    {
+      "entity": "minecraft:pillager",
+      "count": 1,
+      "boss": {
+        "name": "Señor de la Guerra Saqueador",
+        "health": 260,
+        "damage": 12,
+        "armor": 10,
+        "color": "red",
+        "xp": 220,
+        "equipment": {
+          "mainhand": "minecraft:crossbow",
+          "head": "minecraft:iron_helmet",
+          "chest": "minecraft:iron_chestplate"
+        },
+        "abilities": [
+          {
+            "type": "summon",
+            "entity": "minecraft:vindicator",
+            "count": 3,
+            "threshold": 0.66
+          },
+          {
+            "type": "summon",
+            "entity": "minecraft:ravager",
+            "count": 1,
+            "threshold": 0.33
+          },
+          {
+            "type": "slam",
+            "interval": 140,
+            "radius": 6,
+            "amount": 8
+          },
+          {
+            "type": "pull",
+            "interval": 220,
+            "radius": 14
+          }
+        ],
+        "loot_table": "arcana:bosses/pillager_warlord_keep"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:pillager",
+      "min": 5,
+      "max": 8
+    },
+    {
+      "entity": "minecraft:vindicator",
+      "min": 2,
+      "max": 3
+    }
+  ],
+  "loot_table": "arcana:sites/pillager_warlord_keep",
+  "build": {
+    "archetype": "courtyard",
+    "radius": 13,
+    "ruin": 0.1,
+    "chests": 5,
+    "density": 65,
+    "palette": {
+      "wall": "minecraft:cobblestone",
+      "wall_alt": "minecraft:dark_oak_planks",
+      "wall_crack": "minecraft:mossy_cobblestone",
+      "floor": "minecraft:cobblestone",
+      "floor_alt": "minecraft:dark_oak_planks",
+      "pillar": "minecraft:dark_oak_log",
+      "roof": "minecraft:dark_oak_planks",
+      "trim": "minecraft:stripped_dark_oak_log",
+      "light": "minecraft:shroomlight",
+      "window": "minecraft:glass",
+      "foundation": "minecraft:cobblestone",
+      "carpet": "minecraft:red_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:white_banner",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:hay_block",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:candle",
+          "weight": 1
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:barrel",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:crafting_table",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:fletching_table",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dark_oak_fence",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:hay_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:white_banner",
+          "weight": 1
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:lantern",
+          "weight": 3,
+          "props": {
+            "hanging": "true"
+          }
+        },
+        {
+          "block": "minecraft:chain",
+          "weight": 1
+        }
+      ],
+      "yard": [
+        {
+          "block": "minecraft:hay_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:campfire",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:dark_oak_fence",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:white_banner",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:lantern",
+          "weight": 1
+        }
+      ],
+      "centerpiece": [
+        "minecraft:dark_oak_log",
+        "minecraft:dark_oak_fence",
+        "minecraft:white_banner"
+      ],
+      "dais": [
+        "minecraft:dark_oak_planks",
+        "minecraft:red_wool",
+        "minecraft:lantern"
+      ]
+    }
+  }
+}
