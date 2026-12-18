@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:chest",
+  "pools": [ { "rolls": { "min": 3, "max": 6 }, "entries": [
+    { "type": "minecraft:item", "name": "arcana:arcane_shard", "weight": 10 },
+    { "type": "minecraft:item", "name": "minecraft:prismarine_crystals", "weight": 20 }
+  ] } ]
+}
