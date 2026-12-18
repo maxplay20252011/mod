@@ -1,1 +1,10 @@
-{ "itemGroup.arcana": "Arcana", "item.arcana.arcane_shard": "Fragmento arcano" }
+{
+  "itemGroup.arcana": "Arcana",
+  "item.arcana.arcane_shard": "Fragmento arcano",
+  "item.arcana.arcane_staff": "Bastón arcano",
+  "spell.arcana.arcane_bolt": "Rayo arcano",
+  "spell.arcana.blink": "Parpadeo",
+  "spell.arcana.mend": "Remendar",
+  "message.arcana.no_mana": "Sin maná suficiente",
+  "message.arcana.spell_selected": "Hechizo: %s"
+}

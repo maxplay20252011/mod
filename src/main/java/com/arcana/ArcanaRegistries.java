@@ -16,6 +16,8 @@ public final class ArcanaRegistries {
 
     public static final RegistryObject<Item> ARCANE_SHARD = ITEMS.register("arcane_shard", () -> new Item(new Item.Properties()));
 
+    public static final RegistryObject<Item> ARCANE_STAFF = ITEMS.register("arcane_staff", () -> new com.arcana.magic.StaffItem(new Item.Properties()));
+
     public static final RegistryObject<CreativeModeTab> MAIN_TAB = TABS.register("main", () ->
             CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.arcana"))
@@ -28,5 +30,6 @@ public final class ArcanaRegistries {
     public static void register(IEventBus bus) {
         ITEMS.register(bus);
         TABS.register(bus);
+        com.arcana.magic.ArcanaSpells.register(bus);
     }
 }

@@ -13,3 +13,9 @@ mecánicas reutilizables. Cada estructura = un JSON + una loot table + (opcional
 | 2 | Estructura piloto completa (gen por bioma, jefe, guardias, loot) | Se genera y se completa en survival |
 | 3 | Dimensión piloto + portal | Ida y vuelta estable |
 | 4+ | Tandas de 10 estructuras / ~15 armas / 1 dimensión | Tests de datos pasan |
+
+## Añadido por petición del usuario
+- **Mejorar las estructuras ya existentes** ("están medio viejas"). Interpretación provisional: las estructuras
+  vanilla de Minecraft (aldeas, templos, fortalezas, etc.). Pendiente de confirmar cuáles y qué significa "mejorar"
+  (más grandes, más variedad, nuevos jefes/loot, o rediseño estético). Vía técnica: sobrescribir template pools y
+  structure sets por datapack, sin tocar código, e inyectar jefes/loot con el mismo formato `SiteDefinition`.
