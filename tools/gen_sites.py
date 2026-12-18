@@ -307,3 +307,17 @@ for sid, s in SITES.items():
     w(f"loot_tables/bosses/{sid}.json", loot_table("minecraft:entity", s["boss_loot"], rolls=(3, 5)))
 
 print(f"{len(SITES)} estructuras generadas")
+
+# --- Estructuras vanilla que dejan de generarse (sustituidas por las nuestras con el mismo bioma) ---
+# Se sobreescribe el structure_set vanilla con una lista vacía; los ficheros de structure vanilla siguen existiendo
+# (tags de mapas, /place, etc.) pero ya no se generan solos.
+VANILLA_REPLACED = {  # structure_set vanilla -> (spacing, separation, salt) originales de 1.20.1
+    "desert_pyramids": (32, 8, 14357617),  # -> sunscorched_pharaoh_temple
+    "igloos":          (32, 8, 14357618),  # -> frost_queen_citadel
+    "jungle_temples":  (32, 8, 14357619),  # -> jungle_serpent_sanctum
+    "swamp_huts":      (32, 8, 14357620),  # -> swamp_witch_hollow
+}
+for name, (sp, sep, salt) in VANILLA_REPLACED.items():
+    w(f"../minecraft/worldgen/structure_set/{name}.json", {"structures": [],
+        "placement": {"type": "minecraft:random_spread", "spacing": sp, "separation": sep, "salt": salt}})
+print(f"{len(VANILLA_REPLACED)} structure_sets vanilla anulados")

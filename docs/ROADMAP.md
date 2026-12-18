@@ -56,3 +56,9 @@ Referencia: `SunkenObservatory` (biblioteca, telescopio, linternas con cadenas, 
   (no modelos propios). Terreno: se exige variación de altura <= 7 y no bajo el agua, así que en dunas/montaña escarpada
   salen menos.
 
+- **Rehacer vanilla (lote 1) ✅**: se anulan los `structure_set` vanilla `desert_pyramids`, `igloos`, `jungle_temples` y
+  `swamp_huts` (override en `data/minecraft/...`, generado por `tools/gen_sites.py`) y los sustituyen
+  `sunscorched_pharaoh_temple`, `frost_queen_citadel`, `jungle_serpent_sanctum`, `swamp_witch_hollow` en los mismos biomas.
+  Verificado con `locate`: las vanilla ya no aparecen, las aldeas siguen. Efectos colaterales a tener en cuenta: se pierden
+  las trampas/loot vanilla de templos y los spawns de brujas ligados a la choza del pantano (granjas de brujas).
+  Pendiente de decidir: pillager outpost, woodland mansion, monumento oceánico, ruinas/naufragios, ruined portals, aldeas.
