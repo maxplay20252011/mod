@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "arcana:drowned_corsair_cove",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 12,
+    "separation": 4,
+    "salt": 1071274
+  }
+}

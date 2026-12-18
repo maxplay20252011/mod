@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:sunscorched_pharaoh_temple",
+  "biomes": "#minecraft:has_structure/desert_pyramid",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

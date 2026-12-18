@@ -44,3 +44,15 @@ Referencia: `SunkenObservatory` (biblioteca, telescopio, linternas con cadenas, 
   columna) y si no, construye plataforma + portal. `/arcana portal <x y z>` construye uno de llegada.
   Pendiente: generación propia del terreno (noise_settings/bloques temáticos), estructuras de la dimensión,
   clima/partículas del portal, cooldown de supervivencia, las otras 4 dimensiones.
+- **Primera tanda ✅ (10 estructuras)** — motor genérico `arcana:site` (`worldgen/site/*`: arquetipos tower/hall/courtyard/crypt) +
+  jefes data-driven (`boss/BossLogic`: slam, aura, lightning, teleport, pull, fire, summon con umbral o temporizado).
+  Contenido generado por `tools/gen_sites.py` (re-ejecutar tras editarlo; sobrescribe los JSON de sites, worldgen y loot):
+  `withered_sorcerer_tower`, `skeleton_king_crypt`, `sunscorched_pharaoh_temple`, `frost_queen_citadel`, `ember_forge_hall`,
+  `jungle_serpent_sanctum`, `swamp_witch_hollow`, `storm_lord_spire`, `drowned_corsair_cove`, `dwarven_deep_halls`.
+  Verificado en servidor dedicado: `/arcana place` de las 10 (jefe con nombre, guardias, cofres), cortes con `/arcana slice`,
+  y generación natural con `locate` (1–6 km del origen tras ajustar el espaciado por rareza del bioma).
+  Pendiente: habilidades de jefe probadas solo por compilación (no combatidas con jugador real), cofres con loot no
+  inspeccionados por NBT, sin pruebas visuales. Los cuerpos de los jefes son mobs vanilla con stats/equipo/habilidades
+  (no modelos propios). Terreno: se exige variación de altura <= 7 y no bajo el agua, así que en dunas/montaña escarpada
+  salen menos.
+

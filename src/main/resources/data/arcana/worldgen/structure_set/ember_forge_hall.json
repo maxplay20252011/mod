@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "arcana:ember_forge_hall",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 6,
+    "salt": 1039598
+  }
+}

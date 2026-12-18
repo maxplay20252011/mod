@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:jungle_serpent_sanctum",
+  "biomes": "#minecraft:is_jungle",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

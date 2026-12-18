@@ -1,0 +1,153 @@
+{
+  "theme": "Ciudadela de la Reina de Escarcha",
+  "biome_tag": "minecraft:has_structure/igloo",
+  "tier": 3,
+  "bosses": [
+    {
+      "entity": "minecraft:stray",
+      "count": 1,
+      "boss": {
+        "name": "Reina de Escarcha",
+        "health": 240,
+        "damage": 11,
+        "armor": 8,
+        "color": "blue",
+        "xp": 220,
+        "equipment": {
+          "mainhand": "minecraft:bow",
+          "head": "minecraft:diamond_helmet"
+        },
+        "abilities": [
+          {
+            "type": "aura",
+            "effect": "minecraft:slowness",
+            "radius": 10,
+            "amount": 1
+          },
+          {
+            "type": "pull",
+            "interval": 200,
+            "radius": 16
+          },
+          {
+            "type": "summon",
+            "entity": "minecraft:stray",
+            "count": 3,
+            "threshold": 0.5
+          },
+          {
+            "type": "slam",
+            "interval": 140,
+            "radius": 6,
+            "amount": 7
+          }
+        ],
+        "loot_table": "arcana:bosses/frost_queen_citadel"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:stray",
+      "min": 5,
+      "max": 8
+    }
+  ],
+  "loot_table": "arcana:sites/frost_queen_citadel",
+  "build": {
+    "archetype": "courtyard",
+    "radius": 12,
+    "ruin": 0.15,
+    "chests": 4,
+    "density": 55,
+    "palette": {
+      "wall": "minecraft:packed_ice",
+      "wall_alt": "minecraft:blue_ice",
+      "wall_crack": "minecraft:snow_block",
+      "floor": "minecraft:snow_block",
+      "floor_alt": "minecraft:packed_ice",
+      "pillar": "minecraft:quartz_pillar",
+      "roof": "minecraft:blue_ice",
+      "trim": "minecraft:chiseled_quartz_block",
+      "light": "minecraft:sea_lantern",
+      "window": "minecraft:light_blue_stained_glass",
+      "foundation": "minecraft:stone_bricks",
+      "carpet": "minecraft:light_blue_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:white_candle",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:snow",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blue_ice",
+          "weight": 1
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:blue_ice",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:quartz_pillar",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:packed_ice",
+          "weight": 2
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:lantern",
+          "weight": 3,
+          "props": {
+            "hanging": "true"
+          }
+        }
+      ],
+      "yard": [
+        {
+          "block": "minecraft:snow",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:blue_ice",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:packed_ice",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:ice",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:lantern",
+          "weight": 1
+        }
+      ],
+      "centerpiece": [
+        "minecraft:packed_ice",
+        "minecraft:blue_ice",
+        "minecraft:end_rod"
+      ],
+      "dais": [
+        "minecraft:quartz_block",
+        "minecraft:chiseled_quartz_block",
+        "minecraft:sea_lantern"
+      ]
+    }
+  }
+}

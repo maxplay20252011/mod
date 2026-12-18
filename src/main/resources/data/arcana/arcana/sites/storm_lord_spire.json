@@ -1,0 +1,149 @@
+{
+  "theme": "Aguja del Señor de la Tormenta",
+  "biome_tag": "minecraft:is_savanna",
+  "tier": 4,
+  "bosses": [
+    {
+      "entity": "minecraft:illusioner",
+      "count": 1,
+      "boss": {
+        "name": "Señor de la Tormenta",
+        "health": 240,
+        "damage": 10,
+        "armor": 6,
+        "color": "blue",
+        "xp": 240,
+        "equipment": {
+          "mainhand": "minecraft:lightning_rod"
+        },
+        "abilities": [
+          {
+            "type": "lightning",
+            "interval": 100,
+            "radius": 20
+          },
+          {
+            "type": "teleport",
+            "interval": 140
+          },
+          {
+            "type": "summon",
+            "entity": "minecraft:vex",
+            "count": 3,
+            "threshold": 0.5
+          },
+          {
+            "type": "slam",
+            "interval": 160,
+            "radius": 6,
+            "amount": 8
+          }
+        ],
+        "loot_table": "arcana:bosses/storm_lord_spire"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:pillager",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "entity": "minecraft:vex",
+      "min": 2,
+      "max": 4
+    }
+  ],
+  "loot_table": "arcana:sites/storm_lord_spire",
+  "build": {
+    "archetype": "tower",
+    "radius": 7,
+    "floors": 4,
+    "chests": 4,
+    "density": 80,
+    "palette": {
+      "wall": "minecraft:calcite",
+      "wall_alt": "minecraft:quartz_bricks",
+      "wall_crack": "minecraft:cracked_stone_bricks",
+      "floor": "minecraft:smooth_quartz",
+      "floor_alt": "minecraft:quartz_bricks",
+      "pillar": "minecraft:quartz_pillar",
+      "roof": "minecraft:oxidized_copper",
+      "trim": "minecraft:cut_copper",
+      "light": "minecraft:sea_lantern",
+      "window": "minecraft:glass",
+      "foundation": "minecraft:stone_bricks",
+      "carpet": "minecraft:white_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:lightning_rod",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:copper_block",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:candle",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:amethyst_cluster",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:lantern",
+          "weight": 1
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:copper_block",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:lightning_rod",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:chiseled_bookshelf",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:bookshelf",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 1
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:lantern",
+          "weight": 3,
+          "props": {
+            "hanging": "true"
+          }
+        },
+        {
+          "block": "minecraft:chain",
+          "weight": 1
+        }
+      ],
+      "centerpiece": [
+        "minecraft:copper_block",
+        "minecraft:cut_copper",
+        "minecraft:lightning_rod"
+      ],
+      "dais": [
+        "minecraft:quartz_pillar",
+        "minecraft:chiseled_quartz_block",
+        "minecraft:lightning_rod"
+      ]
+    }
+  }
+}

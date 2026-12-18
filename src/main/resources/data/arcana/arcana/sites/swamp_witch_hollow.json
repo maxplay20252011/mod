@@ -1,0 +1,172 @@
+{
+  "theme": "Hondonada de la Bruja Madre",
+  "biome_tag": "minecraft:has_structure/swamp_hut",
+  "tier": 2,
+  "bosses": [
+    {
+      "entity": "minecraft:witch",
+      "count": 1,
+      "boss": {
+        "name": "Bruja Madre del Pantano",
+        "health": 200,
+        "damage": 8,
+        "armor": 4,
+        "color": "green",
+        "xp": 180,
+        "abilities": [
+          {
+            "type": "aura",
+            "effect": "minecraft:poison",
+            "radius": 12,
+            "amount": 1
+          },
+          {
+            "type": "summon",
+            "entity": "minecraft:witch",
+            "count": 2,
+            "threshold": 0.5
+          },
+          {
+            "type": "teleport",
+            "interval": 180
+          },
+          {
+            "type": "slam",
+            "interval": 160,
+            "radius": 5,
+            "amount": 6
+          }
+        ],
+        "loot_table": "arcana:bosses/swamp_witch_hollow"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:witch",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "entity": "minecraft:zombie",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "entity": "minecraft:slime",
+      "min": 2,
+      "max": 3
+    }
+  ],
+  "loot_table": "arcana:sites/swamp_witch_hollow",
+  "build": {
+    "archetype": "courtyard",
+    "radius": 12,
+    "ruin": 0.25,
+    "chests": 4,
+    "density": 60,
+    "palette": {
+      "wall": "minecraft:mud_bricks",
+      "wall_alt": "minecraft:packed_mud",
+      "wall_crack": "minecraft:mossy_cobblestone",
+      "floor": "minecraft:packed_mud",
+      "floor_alt": "minecraft:mud_bricks",
+      "pillar": "minecraft:mangrove_log",
+      "roof": "minecraft:mangrove_planks",
+      "trim": "minecraft:stripped_mangrove_log",
+      "light": "minecraft:shroomlight",
+      "window": "minecraft:green_stained_glass",
+      "foundation": "minecraft:mud_bricks",
+      "carpet": "minecraft:green_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:flower_pot",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:candle",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cauldron",
+          "weight": 1
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:cauldron",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:brewing_stand",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:bookshelf",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crafting_table",
+          "weight": 1
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:soul_lantern",
+          "weight": 2,
+          "props": {
+            "hanging": "true"
+          }
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 3
+        }
+      ],
+      "yard": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:mangrove_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cauldron",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:pumpkin",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:brown_mushroom_block",
+          "weight": 1
+        }
+      ],
+      "centerpiece": [
+        "minecraft:stripped_mangrove_log",
+        "minecraft:soul_lantern"
+      ],
+      "dais": [
+        "minecraft:mud_bricks",
+        "minecraft:cauldron"
+      ]
+    }
+  }
+}

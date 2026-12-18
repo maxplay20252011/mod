@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:swamp_witch_hollow",
+  "biomes": "#minecraft:has_structure/swamp_hut",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

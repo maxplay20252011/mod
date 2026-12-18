@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:storm_lord_spire",
+  "biomes": "#minecraft:is_savanna",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

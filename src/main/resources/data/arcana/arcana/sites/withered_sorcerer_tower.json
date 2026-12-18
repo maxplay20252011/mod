@@ -1,0 +1,152 @@
+{
+  "theme": "Torre del Hechicero Marchito",
+  "biome_tag": "minecraft:is_forest",
+  "tier": 2,
+  "bosses": [
+    {
+      "entity": "minecraft:evoker",
+      "count": 1,
+      "boss": {
+        "name": "Hechicero Marchito",
+        "health": 160,
+        "damage": 10,
+        "armor": 6,
+        "color": "purple",
+        "xp": 120,
+        "equipment": {
+          "mainhand": "minecraft:blaze_rod"
+        },
+        "abilities": [
+          {
+            "type": "summon",
+            "entity": "minecraft:vex",
+            "count": 3,
+            "threshold": 0.5
+          },
+          {
+            "type": "lightning",
+            "interval": 160,
+            "radius": 16
+          },
+          {
+            "type": "aura",
+            "effect": "minecraft:weakness",
+            "radius": 10,
+            "amount": 0
+          },
+          {
+            "type": "teleport",
+            "interval": 200
+          }
+        ],
+        "loot_table": "arcana:bosses/withered_sorcerer_tower"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:witch",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "entity": "minecraft:vindicator",
+      "min": 2,
+      "max": 3
+    }
+  ],
+  "loot_table": "arcana:sites/withered_sorcerer_tower",
+  "build": {
+    "archetype": "tower",
+    "radius": 6,
+    "floors": 3,
+    "chests": 3,
+    "density": 90,
+    "palette": {
+      "wall": "minecraft:mossy_stone_bricks",
+      "wall_alt": "minecraft:stone_bricks",
+      "wall_crack": "minecraft:cracked_stone_bricks",
+      "floor": "minecraft:dark_oak_planks",
+      "floor_alt": "minecraft:spruce_planks",
+      "pillar": "minecraft:stripped_dark_oak_log",
+      "roof": "minecraft:deepslate_tiles",
+      "trim": "minecraft:stripped_dark_oak_log",
+      "light": "minecraft:shroomlight",
+      "window": "minecraft:purple_stained_glass",
+      "foundation": "minecraft:cobblestone",
+      "carpet": "minecraft:purple_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:cauldron",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:brewing_stand",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:flower_pot",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:amethyst_cluster",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:skeleton_skull",
+          "weight": 1
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:bookshelf",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:chiseled_bookshelf",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:lectern",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:crafting_table",
+          "weight": 1
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:soul_lantern",
+          "weight": 3,
+          "props": {
+            "hanging": "true"
+          }
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 3
+        }
+      ],
+      "centerpiece": [
+        "minecraft:obsidian",
+        "minecraft:enchanting_table"
+      ],
+      "dais": [
+        "minecraft:crying_obsidian",
+        "minecraft:crying_obsidian",
+        "minecraft:end_rod"
+      ]
+    }
+  }
+}

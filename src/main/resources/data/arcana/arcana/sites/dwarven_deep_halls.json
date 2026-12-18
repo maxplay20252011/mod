@@ -1,0 +1,162 @@
+{
+  "theme": "Salones Enanos de las Profundidades",
+  "biome_tag": "minecraft:is_mountain",
+  "tier": 4,
+  "bosses": [
+    {
+      "entity": "minecraft:zombie",
+      "count": 1,
+      "boss": {
+        "name": "Rey Enano del Subsuelo",
+        "health": 280,
+        "damage": 13,
+        "armor": 14,
+        "color": "yellow",
+        "xp": 240,
+        "equipment": {
+          "mainhand": "minecraft:diamond_pickaxe",
+          "head": "minecraft:diamond_helmet",
+          "chest": "minecraft:diamond_chestplate",
+          "legs": "minecraft:iron_leggings"
+        },
+        "abilities": [
+          {
+            "type": "slam",
+            "interval": 110,
+            "radius": 6,
+            "amount": 10
+          },
+          {
+            "type": "summon",
+            "entity": "minecraft:silverfish",
+            "count": 5,
+            "interval": 260,
+            "radius": 18
+          },
+          {
+            "type": "pull",
+            "interval": 220,
+            "radius": 14
+          },
+          {
+            "type": "aura",
+            "effect": "minecraft:mining_fatigue",
+            "radius": 10,
+            "amount": 0
+          }
+        ],
+        "loot_table": "arcana:bosses/dwarven_deep_halls"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:zombie",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "entity": "minecraft:silverfish",
+      "min": 4,
+      "max": 6
+    }
+  ],
+  "loot_table": "arcana:sites/dwarven_deep_halls",
+  "build": {
+    "archetype": "crypt",
+    "depth": 18,
+    "chests": 6,
+    "density": 70,
+    "palette": {
+      "wall": "minecraft:stone_bricks",
+      "wall_alt": "minecraft:polished_andesite",
+      "wall_crack": "minecraft:cracked_stone_bricks",
+      "floor": "minecraft:polished_andesite",
+      "floor_alt": "minecraft:stone_bricks",
+      "pillar": "minecraft:chiseled_stone_bricks",
+      "roof": "minecraft:stone_bricks",
+      "trim": "minecraft:cut_copper",
+      "light": "minecraft:glowstone",
+      "window": "minecraft:glass",
+      "foundation": "minecraft:stone",
+      "carpet": "minecraft:red_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:anvil",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:iron_block",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:coal_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gold_block",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:raw_iron_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:candle",
+          "weight": 1
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:barrel",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blast_furnace",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:smithing_table",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:iron_block",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:raw_copper_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:gold_block",
+          "weight": 1
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:lantern",
+          "weight": 3,
+          "props": {
+            "hanging": "true"
+          }
+        },
+        {
+          "block": "minecraft:chain",
+          "weight": 1
+        }
+      ],
+      "tomb": [
+        "minecraft:raw_gold_block",
+        "minecraft:raw_gold_block",
+        "minecraft:candle"
+      ],
+      "dais": [
+        "minecraft:gold_block",
+        "minecraft:gold_block",
+        "minecraft:lantern"
+      ]
+    }
+  }
+}

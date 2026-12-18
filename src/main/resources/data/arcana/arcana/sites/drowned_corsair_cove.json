@@ -1,0 +1,164 @@
+{
+  "theme": "Cala del Corsario Ahogado",
+  "biome_tag": "minecraft:is_beach",
+  "tier": 2,
+  "bosses": [
+    {
+      "entity": "minecraft:drowned",
+      "count": 1,
+      "boss": {
+        "name": "Capitán Corsario Ahogado",
+        "health": 220,
+        "damage": 12,
+        "armor": 6,
+        "color": "blue",
+        "xp": 180,
+        "equipment": {
+          "mainhand": "minecraft:trident",
+          "head": "minecraft:iron_helmet"
+        },
+        "abilities": [
+          {
+            "type": "slam",
+            "interval": 120,
+            "radius": 6,
+            "amount": 8
+          },
+          {
+            "type": "pull",
+            "interval": 200,
+            "radius": 12
+          },
+          {
+            "type": "summon",
+            "entity": "minecraft:drowned",
+            "count": 3,
+            "threshold": 0.5
+          },
+          {
+            "type": "aura",
+            "effect": "minecraft:mining_fatigue",
+            "radius": 8,
+            "amount": 0
+          }
+        ],
+        "loot_table": "arcana:bosses/drowned_corsair_cove"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:drowned",
+      "min": 5,
+      "max": 8
+    }
+  ],
+  "loot_table": "arcana:sites/drowned_corsair_cove",
+  "build": {
+    "archetype": "courtyard",
+    "radius": 11,
+    "ruin": 0.3,
+    "chests": 4,
+    "density": 60,
+    "palette": {
+      "wall": "minecraft:spruce_planks",
+      "wall_alt": "minecraft:dark_oak_planks",
+      "wall_crack": "minecraft:stripped_dark_oak_log",
+      "floor": "minecraft:spruce_planks",
+      "floor_alt": "minecraft:dark_oak_planks",
+      "pillar": "minecraft:dark_oak_log",
+      "roof": "minecraft:dark_oak_planks",
+      "trim": "minecraft:stripped_spruce_log",
+      "light": "minecraft:sea_lantern",
+      "window": "minecraft:glass",
+      "foundation": "minecraft:cobblestone",
+      "carpet": "minecraft:blue_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:candle",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:flower_pot",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:lantern",
+          "weight": 1
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:barrel",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:crafting_table",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:bookshelf",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:cartography_table",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:spruce_log",
+          "weight": 1
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:lantern",
+          "weight": 3,
+          "props": {
+            "hanging": "true"
+          }
+        }
+      ],
+      "yard": [
+        {
+          "block": "minecraft:barrel",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:hay_block",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:campfire",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:lantern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:spruce_fence",
+          "weight": 1
+        }
+      ],
+      "centerpiece": [
+        "minecraft:barrel",
+        "minecraft:barrel"
+      ],
+      "dais": [
+        "minecraft:dark_oak_planks",
+        "minecraft:dark_oak_planks",
+        "minecraft:lantern"
+      ]
+    }
+  }
+}

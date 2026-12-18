@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:drowned_corsair_cove",
+  "biomes": "#minecraft:is_beach",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

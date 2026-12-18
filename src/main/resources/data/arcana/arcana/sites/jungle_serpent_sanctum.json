@@ -1,0 +1,149 @@
+{
+  "theme": "Santuario de la Serpiente",
+  "biome_tag": "minecraft:is_jungle",
+  "tier": 3,
+  "bosses": [
+    {
+      "entity": "minecraft:zombie",
+      "count": 1,
+      "boss": {
+        "name": "Sacerdote Serpiente",
+        "health": 240,
+        "damage": 12,
+        "armor": 6,
+        "color": "green",
+        "xp": 200,
+        "equipment": {
+          "mainhand": "minecraft:golden_axe",
+          "head": "minecraft:chainmail_helmet"
+        },
+        "abilities": [
+          {
+            "type": "aura",
+            "effect": "minecraft:poison",
+            "radius": 9,
+            "amount": 1
+          },
+          {
+            "type": "summon",
+            "entity": "minecraft:cave_spider",
+            "count": 4,
+            "interval": 300,
+            "radius": 20
+          },
+          {
+            "type": "slam",
+            "interval": 140,
+            "radius": 6,
+            "amount": 7
+          },
+          {
+            "type": "pull",
+            "interval": 240,
+            "radius": 14
+          }
+        ],
+        "loot_table": "arcana:bosses/jungle_serpent_sanctum"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "entity": "minecraft:zombie",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "entity": "minecraft:cave_spider",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "entity": "minecraft:spider",
+      "min": 2,
+      "max": 3
+    }
+  ],
+  "loot_table": "arcana:sites/jungle_serpent_sanctum",
+  "build": {
+    "archetype": "hall",
+    "half_x": 9,
+    "half_z": 12,
+    "chests": 4,
+    "density": 60,
+    "palette": {
+      "wall": "minecraft:mossy_cobblestone",
+      "wall_alt": "minecraft:mossy_stone_bricks",
+      "wall_crack": "minecraft:cracked_stone_bricks",
+      "floor": "minecraft:mossy_stone_bricks",
+      "floor_alt": "minecraft:stone_bricks",
+      "pillar": "minecraft:chiseled_stone_bricks",
+      "roof": "minecraft:mossy_cobblestone",
+      "trim": "minecraft:stripped_jungle_log",
+      "light": "minecraft:verdant_froglight",
+      "window": "minecraft:lime_stained_glass",
+      "foundation": "minecraft:mossy_cobblestone",
+      "carpet": "minecraft:green_carpet"
+    },
+    "decor": {
+      "floor": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:mossy_cobblestone_wall",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cobweb",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:flowering_azalea",
+          "weight": 1
+        }
+      ],
+      "edge": [
+        {
+          "block": "minecraft:mossy_cobblestone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:jungle_log",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:barrel",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:chiseled_stone_bricks",
+          "weight": 1
+        }
+      ],
+      "ceiling": [
+        {
+          "block": "minecraft:lantern",
+          "weight": 2,
+          "props": {
+            "hanging": "true"
+          }
+        },
+        {
+          "block": "minecraft:hanging_roots",
+          "weight": 3
+        }
+      ],
+      "dais": [
+        "minecraft:mossy_stone_bricks",
+        "minecraft:chiseled_stone_bricks",
+        "minecraft:lantern"
+      ]
+    }
+  }
+}

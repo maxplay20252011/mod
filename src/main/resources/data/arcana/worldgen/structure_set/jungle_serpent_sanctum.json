@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "arcana:jungle_serpent_sanctum",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 24,
+    "separation": 10,
+    "salt": 1047517
+  }
+}

@@ -34,6 +34,25 @@ public final class ArcanaCommands {
                                 .executes(c -> place(c, null))
                                 .then(Commands.argument("pos", BlockPosArgument.blockPos())
                                         .executes(c -> place(c, BlockPosArgument.getBlockPos(c, "pos"))))))
+                .then(Commands.literal("slice")
+                        .then(Commands.argument("pos", BlockPosArgument.blockPos())
+                                .then(Commands.argument("half", com.mojang.brigadier.arguments.IntegerArgumentType.integer(1, 30)).executes(c -> {
+                                    BlockPos p = BlockPosArgument.getBlockPos(c, "pos");
+                                    int half = com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "half");
+                                    StringBuilder sb = new StringBuilder("\n");
+                                    var level = c.getSource().getLevel();
+                                    for (int z = -half; z <= half; z++) {
+                                        for (int x = -half; x <= half; x++) {
+                                            var st = level.getBlockState(p.offset(x, 0, z));
+                                            String path = net.minecraft.core.registries.BuiltInRegistries.BLOCK.getKey(st.getBlock()).getPath();
+                                            char ch = st.isAir() ? '.' : path.equals("ladder") ? 'H' : path.equals("chest") ? 'C' : path.contains("glass") ? '=' : path.equals("water") ? '~' : Character.toLowerCase(path.charAt(0));
+                                            sb.append(ch);
+                                        }
+                                        sb.append('\n');
+                                    }
+                                    c.getSource().sendSuccess(() -> Component.literal(sb.toString()), false);
+                                    return 1;
+                                }))))
                 .then(Commands.literal("portal")
                         .then(Commands.argument("pos", BlockPosArgument.blockPos()).executes(c -> {
                             BlockPos p = BlockPosArgument.getBlockPos(c, "pos");

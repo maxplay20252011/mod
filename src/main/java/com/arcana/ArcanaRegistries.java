@@ -36,5 +36,6 @@ public final class ArcanaRegistries {
         com.arcana.entity.ArcanaEntities.register(bus);
         com.arcana.portal.ArcanaBlocks.register(bus);
         com.arcana.worldgen.SunkenObservatory.Registry.register(bus);
+        com.arcana.worldgen.site.SiteStructure.Registry.register(bus);
     }
 }

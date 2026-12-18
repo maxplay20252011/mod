@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:skeleton_king_crypt",
+  "biomes": "#minecraft:is_hill",
+  "step": "underground_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

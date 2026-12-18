@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:dwarven_deep_halls",
+  "biomes": "#minecraft:is_mountain",
+  "step": "underground_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:withered_sorcerer_tower",
+  "biomes": "#minecraft:is_forest",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

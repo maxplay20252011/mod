@@ -1,0 +1,8 @@
+{
+  "type": "arcana:site",
+  "site": "arcana:frost_queen_citadel",
+  "biomes": "#minecraft:has_structure/igloo",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}
