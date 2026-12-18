@@ -19,7 +19,7 @@ mecánicas reutilizables. Cada estructura = un JSON + una loot table + (opcional
   vanilla de Minecraft (aldeas, templos, fortalezas, etc.). Pendiente de confirmar cuáles y qué significa "mejorar"
   (más grandes, más variedad, nuevos jefes/loot, o rediseño estético). Vía técnica: sobrescribir template pools y
   structure sets por datapack, sin tocar código, e inyectar jefes/loot con el mismo formato `SiteDefinition`.
-- **Colocación manual en creativo** (para más adelante): comando `/arcana place <site>` y un ítem "Colocador de
+- ✅ **Colocación manual en creativo** (hecho; `StructurePlacer` + `ManualPlacement`): comando `/arcana place <site>` y un ítem "Colocador de
   estructuras" solo creativo. Ambos leen `SiteManager`, así cada estructura nueva queda disponible sin código extra.
   Decidir cómo se maneja el terreno irregular o chunks sin cargar (colocar entera vs. rechazar con aviso).
 
@@ -35,3 +35,6 @@ Referencia: `SunkenObservatory` (biblioteca, telescopio, linternas con cadenas, 
 ## Estado
 - Fase 0 ✅, Fase 1 (magia) ✅, Fase 2 (estructura piloto) ✅ verificada en servidor dedicado
   (generación natural en océano profundo, jefe + guardias, loot).
+- Colocación manual ✅: `/arcana place <site> [x y z]` y el ítem "Colocador de estructuras" (agachado = cambiar,
+  clic derecho = colocar encima del bloque; solo creativo). **Contrato para cada estructura nueva:** si
+  `ManualPlacement.active()`, anclarse en `ManualPlacement.origin()` y saltarse comprobaciones de bioma/profundidad.

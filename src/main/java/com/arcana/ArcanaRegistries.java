@@ -18,6 +18,8 @@ public final class ArcanaRegistries {
 
     public static final RegistryObject<Item> ARCANE_STAFF = ITEMS.register("arcane_staff", () -> new com.arcana.magic.StaffItem(new Item.Properties()));
 
+    public static final RegistryObject<Item> STRUCTURE_PLACER = ITEMS.register("structure_placer", () -> new com.arcana.content.PlacerItem(new Item.Properties().rarity(net.minecraft.world.item.Rarity.EPIC)));
+
     public static final RegistryObject<CreativeModeTab> MAIN_TAB = TABS.register("main", () ->
             CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.arcana"))

@@ -1,0 +1,57 @@
+package com.arcana.content;
+
+import com.arcana.Arcana;
+import com.arcana.worldgen.StructurePlacer;
+import com.mojang.brigadier.CommandDispatcher;
+import com.mojang.brigadier.context.CommandContext;
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.Commands;
+import net.minecraft.commands.SharedSuggestionProvider;
+import net.minecraft.commands.arguments.ResourceLocationArgument;
+import net.minecraft.commands.arguments.coordinates.BlockPosArgument;
+import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.HitResult;
+import net.minecraftforge.event.RegisterCommandsEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+
+/** /arcana place <estructura> [x y z]: sin coordenadas usa el bloque al que miras. */
+@Mod.EventBusSubscriber(modid = Arcana.MOD_ID)
+public final class ArcanaCommands {
+    private ArcanaCommands() {}
+
+    @SubscribeEvent
+    public static void register(RegisterCommandsEvent e) {
+        CommandDispatcher<CommandSourceStack> d = e.getDispatcher();
+        d.register(Commands.literal("arcana").requires(s -> s.hasPermission(2))
+                .then(Commands.literal("place")
+                        .then(Commands.argument("site", ResourceLocationArgument.id())
+                                .suggests((c, b) -> SharedSuggestionProvider.suggestResource(SiteManager.INSTANCE.all().keySet(), b))
+                                .executes(c -> place(c, null))
+                                .then(Commands.argument("pos", BlockPosArgument.blockPos())
+                                        .executes(c -> place(c, BlockPosArgument.getBlockPos(c, "pos")))))));
+    }
+
+    private static int place(CommandContext<CommandSourceStack> c, BlockPos explicit) {
+        CommandSourceStack src = c.getSource();
+        ResourceLocation id = ResourceLocationArgument.getId(c, "site");
+        BlockPos pos = explicit;
+        if (pos == null) {
+            if (!(src.getEntity() instanceof Player p)) {
+                src.sendFailure(Component.translatable("message.arcana.need_pos"));
+                return 0;
+            }
+            HitResult hit = p.pick(100, 0, false);
+            pos = hit instanceof BlockHitResult b && hit.getType() == HitResult.Type.BLOCK ? b.getBlockPos().above() : p.blockPosition();
+        }
+        Component err = StructurePlacer.place(src.getLevel(), id, pos);
+        if (err != null) { src.sendFailure(err); return 0; }
+        BlockPos shown = pos;
+        src.sendSuccess(() -> Component.translatable("message.arcana.placed", id.toString(), shown.getX(), shown.getY(), shown.getZ()), true);
+        return 1;
+    }
+}

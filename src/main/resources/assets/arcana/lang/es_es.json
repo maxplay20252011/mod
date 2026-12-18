@@ -7,5 +7,13 @@
   "spell.arcana.blink": "Parpadeo",
   "spell.arcana.mend": "Remendar",
   "message.arcana.no_mana": "Sin maná suficiente",
-  "message.arcana.spell_selected": "Hechizo: %s"
+  "message.arcana.spell_selected": "Hechizo: %s",
+  "item.arcana.structure_placer": "Colocador de estructuras",
+  "message.arcana.unknown_site": "Estructura desconocida: %s",
+  "message.arcana.place_failed": "No se pudo colocar %s",
+  "message.arcana.need_pos": "Desde consola hay que indicar coordenadas",
+  "message.arcana.placed": "Colocada %s en %s, %s, %s",
+  "message.arcana.placed_short": "Colocada: %s",
+  "message.arcana.site_selected": "Estructura: %s",
+  "message.arcana.creative_only": "Solo en modo creativo"
 }

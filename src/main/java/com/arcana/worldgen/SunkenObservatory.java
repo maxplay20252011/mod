@@ -34,10 +34,16 @@ public class SunkenObservatory extends Structure {
 
     @Override
     protected Optional<GenerationStub> findGenerationPoint(GenerationContext ctx) {
-        int x = ctx.chunkPos().getMiddleBlockX(), z = ctx.chunkPos().getMiddleBlockZ();
-        int y = ctx.chunkGenerator().getFirstOccupiedHeight(x, z, Heightmap.Types.OCEAN_FLOOR_WG, ctx.heightAccessor(), ctx.randomState());
-        if (y > 40) return Optional.empty(); // solo fondo marino profundo
-        return Optional.of(new GenerationStub(new BlockPos(x, y, z), b -> b.addPiece(new Piece(x, y, z))));
+        int x, y, z;
+        if (ManualPlacement.active()) { // colocación manual: anclaje exacto, sin comprobar bioma ni profundidad
+            x = ManualPlacement.origin().getX(); y = ManualPlacement.origin().getY(); z = ManualPlacement.origin().getZ();
+        } else {
+            x = ctx.chunkPos().getMiddleBlockX(); z = ctx.chunkPos().getMiddleBlockZ();
+            y = ctx.chunkGenerator().getFirstOccupiedHeight(x, z, Heightmap.Types.OCEAN_FLOOR_WG, ctx.heightAccessor(), ctx.randomState());
+            if (y > 40) return Optional.empty(); // solo fondo marino profundo
+        }
+        final int fx = x, fy = y, fz = z;
+        return Optional.of(new GenerationStub(new BlockPos(fx, fy, fz), b -> b.addPiece(new Piece(fx, fy, fz))));
     }
 
     @Override public StructureType<?> type() { return Registry.TYPE.get(); }
